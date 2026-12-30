@@ -1,11 +1,11 @@
-# Slingshot - AI prompt launcher and custom bang search extension
+# Slingshot
 
 [![Get the Add-on for Firefox](https://img.shields.io/badge/Get%20the%20Add--on-Firefox-FF7139?logo=firefoxbrowser&logoColor=white)](https://addons.mozilla.org/en-US/firefox/addon/slingshot/)
 [![Available in the Chrome Web Store](https://img.shields.io/badge/Available%20in%20the-Chrome%20Web%20Store-4285F4?logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/slingshot/cgclkhlbabhmibdmedkhbcpflcjpalmg)
 [![Manifest V3](https://img.shields.io/badge/Manifest-V3-5548e8)](manifest.json)
 [![License: Source Visible](https://img.shields.io/badge/license-source--visible-lightgrey)](SOURCE-LICENSE.md)
 
-Slingshot is a browser extension for fast custom bang search, AI prompt launching, and multi-site search shortcuts. Type a shortcut such as `!yt lo-fi beats`, `!cl explain this code`, or `!all laptop stand`, and Slingshot opens the right search engine or AI assistant instantly.
+Search any site or prompt any AI assistant straight from your browser. Type `!yt lo-fi beats` to search YouTube, `!cl explain this code` to ask Claude, or `!ai compare these ideas` to ask all your active AI tools at once.
 
 Install the official extension:
 
@@ -94,9 +94,4 @@ Read [SOURCE-LICENSE.md](SOURCE-LICENSE.md) before reusing any code.
 Useful docs:
 
 - [Architecture](docs/ARCHITECTURE.md)
-- [SEO and store listing notes](docs/marketing/SEO_AND_STORE_LISTING.md)
 - [Supabase setup](docs/supabase)
-
-## Repository Topics
-
-Suggested GitHub topics: `chrome-extension`, `firefox-addon`, `webextension`, `browser-extension`, `manifest-v3`, `custom-search`, `bang-search`, `duckduckgo-bangs`, `ai-tools`, `ai-prompt`, `omnibox`, `productivity`.
